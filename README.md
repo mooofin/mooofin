@@ -9,7 +9,7 @@
   / program analysis enthusiast
 </p>
 
-## Musings 
+## Musings sometimes
 
 | Date | Post |
 | --- | --- |
