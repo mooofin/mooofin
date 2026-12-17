@@ -6,7 +6,7 @@
    dfir-analyst @IIT Kanpur / ctf's with:
   <a href="https://ctftime.org/team/58979">r3kapig</a>,
   <a href="https://ctftime.org/team/220336/">L3AK</a>
-  / program analysis enthusiast
+  / memory forensics enthusiast
 </p>
 
 ## Musings sometimes
